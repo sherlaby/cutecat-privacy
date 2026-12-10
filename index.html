@@ -179,6 +179,7 @@
   const label = document.getElementById("language-label");
   const policies = [...document.querySelectorAll("[data-policy]")];
   const labels = { en: "Language", "zh-CN": "语言", "zh-HK": "語言", "zh-TW": "語言" };
+  const storageKey = "cutecat-privacy-language";
 
   function showPolicy(language) {
     const policy = policies.find((article) => article.lang === language) || policies[0];
@@ -190,8 +191,21 @@
   }
 
   const requestedLanguage = new URLSearchParams(location.search).get("lang");
-  showPolicy(requestedLanguage);
-  menu.addEventListener("change", () => showPolicy(menu.value));
+  let savedLanguage;
+  try {
+    savedLanguage = localStorage.getItem(storageKey);
+  } catch {
+    // The page also works when browser storage is unavailable.
+  }
+  showPolicy(policies.some((policy) => policy.lang === requestedLanguage) ? requestedLanguage : savedLanguage);
+  menu.addEventListener("change", () => {
+    showPolicy(menu.value);
+    try {
+      localStorage.setItem(storageKey, menu.value);
+    } catch {
+      // The current selection still applies to this page.
+    }
+  });
   picker.hidden = false;
 </script>
 </body>
