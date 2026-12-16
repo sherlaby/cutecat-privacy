@@ -39,7 +39,7 @@
 
   <article lang="en" data-policy>
     <h1>Cute Cat Privacy Policy</h1>
-    <p class="meta">Effective date: <time datetime="2026-12-13">December 13, 2026</time><br>
+    <p class="meta">Effective date: <time datetime="2026-12-16">December 16, 2026</time><br>
       Application: Cute Cat for Android (<code>com.slb.cutecat</code>)<br>
       Developer contact: <a href="mailto:sherlaby2dd@gmail.com">sherlaby2dd@gmail.com</a></p>
     <p>Cute Cat is operated by an independent developer. This policy explains how the app handles your information.</p>
@@ -48,13 +48,16 @@
     <p>Cute Cat uses Android’s system pickers to access the photos, videos, and folders you select. The app uses that access to import, preview, play, delete, or export files. Imported media and related file information are encrypted and stored in the vault folder you choose. The app decrypts content on your device as needed for preview and playback.</p>
     <p><strong>The developer does not receive your vault files, photos, videos, or vault password.</strong> Cute Cat does not require an app account and does not offer cloud sync or cloud backup.</p>
     <p>When you export a file, the app writes a decrypted copy to the folder you select for that export. If a third-party service provides that folder, its own policies govern how it handles the exported copy.</p>
+    <p>After a successful export, Cute Cat keeps an encrypted list of up to five recent export folders per vault on this device. Android may retain read and write access to these folders so you can select them again. You choose a destination for every export. Tap × to remove a folder from the list without deleting any files. Clearing app data or uninstalling removes the lists. They are not copied with the vault.</p>
     <p><strong>Originals and vault files are kept by default.</strong> Two independent settings on this device let you request deletion after a transfer. Each batch requires your confirmation. After importing through the file picker, you can delete supported originals. After exporting to local storage, you can delete the corresponding vault files. Exported copies remain outside vault protection. Cute Cat cannot restore deleted vault files.</p>
-    <p>Before deletion, Cute Cat checks file contents and file information such as size and modification time on your device. File identifiers and hashes used for these checks are held temporarily in memory and are not sent to the developer. Files that fail to transfer or cannot be verified are kept.</p>
+    <p>Before deletion, Cute Cat checks file contents and file information such as size and modification time on your device. File identifiers and hashes used for these checks are held temporarily in memory and are not sent to the developer. Files that fail to transfer or cannot be verified are kept. If Cute Cat cannot confirm that the copy was saved, it keeps the original.</p>
 
-    <h2>Passwords, fingerprints, and local settings</h2>
+    <h2>Passwords, quick unlock, and local settings</h2>
     <p>Your vault password protects the decryption key. Cute Cat does not store the password in plain text and cannot recover or reset a forgotten password.</p>
-    <p>If you enable fingerprint unlock, Android performs the verification. Cute Cat does not read or store fingerprint images or templates. Android Keystore protects the material used for quick unlock on this device and installation.</p>
+    <p>If you enable quick unlock, Android verifies your biometrics or screen lock. Cute Cat does not read or store biometric data, your device PIN, pattern, or screen lock password. Android Keystore protects the material used for quick unlock on this device and installation.</p>
     <p>Folder permissions, saved vault shortcuts and names, appearance preferences, and Pro status are stored in the app’s local data so they can be used the next time you open the app.</p>
+    <p><strong>Screen capture protection is on by default.</strong> Cute Cat asks Android to block screenshots and screen recordings. If you turn protection off, photos and videos shown in the app may be captured. Captured copies are outside the vault and are not protected by your vault password. Password screens remain protected.</p>
+    <p><strong>Your vault locks when the screen turns off.</strong> By default, switching apps while the screen is on leaves the vault unlocked. Someone using your unlocked device could return to Cute Cat and view your files. To lock the vault when the app goes into the background, turn on “Lock when leaving” in Settings → Security. Both settings are stored on this device and apply to all vaults.</p>
 
     <h2>Google Play purchases</h2>
     <p>Google Play handles Pro purchases, purchase acknowledgment, and restoration. Cute Cat checks the purchase status for this app and uses the product identifier, purchase status, and purchase token to confirm the transaction and determine Pro access. The app stores whether Pro is enabled on your device and <strong>does not send purchase tokens to a developer server</strong>.</p>
@@ -65,7 +68,7 @@
 
     <h2>Retention and deletion</h2>
     <ul>
-      <li>Vault files remain in the folder you chose until you delete them. Removing a saved vault shortcut removes the local shortcut and its access permission. The vault files remain in their folder.</li>
+      <li>Vault files remain in the folder you chose until you delete them. Removing a vault shortcut or a recent folder does not delete files. Cute Cat releases access to folders no longer in use. When space for saved permissions runs low, it prioritizes vaults and may release access to the least recently used export folders. These folders stay on the list, but you may need to grant access again.</li>
       <li>Clearing app data or uninstalling removes the app’s local settings and shortcuts. <strong>Vault files remain in the selected folder.</strong> After reinstalling, select the folder again and enter the original password.</li>
       <li>Media originals, exported files, and backups you make are separate copies. Manage or delete them where they are stored.</li>
       <li>Google retains Google Play transaction records according to its own policies. Clearing app data or uninstalling does not erase those records.</li>
@@ -78,7 +81,7 @@
 
   <article lang="zh-CN" data-policy hidden>
     <h1>萌喵（Cute Cat）隐私政策</h1>
-    <p class="meta">生效日期：<time datetime="2026-12-13">2026年12月13日</time><br>
+    <p class="meta">生效日期：<time datetime="2026-12-16">2026年12月16日</time><br>
       适用应用：萌喵（Android，<code>com.slb.cutecat</code>）<br>
       开发者联系：<a href="mailto:sherlaby2dd@gmail.com">sherlaby2dd@gmail.com</a></p>
     <p>萌喵由个人开发者运营。本政策说明应用如何处理您的信息。</p>
@@ -87,13 +90,16 @@
     <p>萌喵通过 Android 系统选择器访问您主动选中的照片、视频和文件夹，用于导入、预览、播放、删除或导出。导入的媒体及相关文件信息会加密保存在您选择的保险库文件夹中。预览和播放时，应用按需在设备上解密。</p>
     <p><strong>开发者不会接收您的保险库文件、照片、视频或保险库密码。</strong>萌喵无需注册应用账号，也不提供云同步或云备份。</p>
     <p>导出时，应用将解密后的副本写入您当次选定的文件夹。如果该文件夹由第三方服务提供，第三方对导出文件的处理适用其自身政策。</p>
+    <p>导出成功后，萌喵会在本机为每个保险库加密保存最近使用的最多 5 个导出文件夹。为方便再次选择，应用会在系统支持时保留文件夹的读写授权。每次导出仍由您选择目标位置。点击记录右侧的 × 可移除记录，不会删除文件。清除应用数据或卸载会清空这些记录，复制保险库不会带走记录。</p>
     <p><strong>导入后默认保留原文件，导出后默认保留库内文件。</strong>您可以在本机分别开启两项删除功能，每批删除仍需您确认。通过文件选择器导入后，可删除支持此操作的原文件。导出到本机后，可删除对应的库内文件。导出的副本会保留，不受保险库密码保护。萌喵无法恢复已删除的库内文件。</p>
-    <p>删除前，萌喵在设备上核对文件内容、大小和修改时间等信息。用于核对的文件标识和摘要仅暂存在内存中，不会发送给开发者。传输失败或无法核对的文件会保留。</p>
+    <p>删除前，萌喵在设备上核对文件内容、大小和修改时间等信息。用于核对的文件标识和摘要仅暂存在内存中，不会发送给开发者。传输失败或无法核对的文件会保留。无法确认副本已保存时，也会保留原文件。</p>
 
-    <h2>密码、指纹和本机设置</h2>
+    <h2>密码、快捷解锁和本机设置</h2>
     <p>保险库密码用于保护解密密钥。萌喵不会以明文保存密码，也无法找回或重置忘记的密码。</p>
-    <p>开启指纹快捷解锁后，验证由 Android 系统完成。萌喵不会读取或保存指纹图像或指纹模板。快捷解锁材料由 Android 密钥库保护，用于当前设备上的这次安装。</p>
+    <p>开启快捷解锁后，Android 系统负责验证生物识别信息或锁屏凭据。萌喵不会读取或保存生物识别信息、系统 PIN 码、解锁图案或锁屏密码。快捷解锁材料由 Android 密钥库保护，用于当前设备上的这次安装。</p>
     <p>文件夹授权、保险库快捷位置及名称、外观偏好和 Pro 状态保存在应用的本机数据中，供下次打开应用时使用。</p>
+    <p><strong>「截屏保护」默认开启。</strong>萌喵会请求 Android 系统阻止截屏和录屏。关闭后，应用内显示的照片和视频可能被截屏或录屏。这些截图和录屏保存在保险库外，不受保险库密码保护。密码页面仍受保护。</p>
+    <p><strong>熄屏时，保险库会自动锁定。</strong>默认情况下，亮屏时切换应用会让保险库保持解锁。能使用您已解锁设备的人可能返回萌喵查看文件。如需在应用进入后台时锁定保险库，请在「设置 → 安全」中开启「离开时锁定」。这两项设置保存在本机，适用于所有保险库。</p>
 
     <h2>Google Play 购买</h2>
     <p>Google Play 处理 Pro 购买、确认及恢复。萌喵会查询本应用的购买状态，并使用商品标识、购买状态和购买令牌确认交易及判断 Pro 权益。应用在本机保存 Pro 是否已启用，<strong>不会把购买令牌发送到开发者服务器</strong>。</p>
@@ -104,7 +110,7 @@
 
     <h2>数据保留与删除</h2>
     <ul>
-      <li>保险库文件保存在您选择的文件夹中，直到您删除它们。移除保险库快捷位置只会移除本机入口及其授权，保险库文件仍留在原文件夹。</li>
+      <li>保险库文件保存在您选择的文件夹中，直到您删除它们。移除快捷位置或导出记录不会删除文件。萌喵会释放不再使用的文件夹授权。接近系统授权数量上限时，萌喵优先保留保险库授权，可能释放最久未使用且仅用于导出的文件夹授权。相关记录仍会保留，再次使用时可能需要重新授权。</li>
       <li>清除应用数据或卸载会移除本机设置和快捷位置。<strong>保险库文件仍保留。</strong>重新安装后，可以重新选择文件夹并输入原密码打开保险库。</li>
       <li>系统相册原件、导出文件和自行制作的备份是独立副本，可以在各自的存放位置管理或删除。</li>
       <li>Google Play 的交易记录由 Google 按其政策保留。清除应用数据或卸载不会删除这些记录。</li>
@@ -117,7 +123,7 @@
 
   <article lang="zh-HK" data-policy hidden>
     <h1>萌喵（Cute Cat）私隱政策</h1>
-    <p class="meta">生效日期：<time datetime="2026-12-13">2026年12月13日</time><br>
+    <p class="meta">生效日期：<time datetime="2026-12-16">2026年12月16日</time><br>
       適用應用程式：萌喵（Android，<code>com.slb.cutecat</code>）<br>
       開發者聯絡：<a href="mailto:sherlaby2dd@gmail.com">sherlaby2dd@gmail.com</a></p>
     <p>萌喵由個人開發者營運。本政策說明應用程式如何處理您的資料。</p>
@@ -126,13 +132,16 @@
     <p>萌喵透過 Android 系統選擇器存取您選取的相片、影片和資料夾，用於匯入、預覽、播放、刪除或匯出。匯入的媒體及相關檔案資料會經加密後儲存在您選擇的保險庫資料夾內。預覽和播放時，應用程式會在裝置上按需要解密。</p>
     <p><strong>開發者不會接收您的保險庫檔案、相片、影片或保險庫密碼。</strong>萌喵毋須登記應用程式帳戶，亦不提供雲端同步或雲端備份。</p>
     <p>匯出時，應用程式會將解密後的副本寫入您當次選取的資料夾。如該資料夾由第三方服務提供，匯出檔案的處理須依照該服務的政策。</p>
+    <p>匯出成功後，萌喵會在本機為每個保險庫加密儲存最近使用的最多 5 個匯出資料夾。為方便再次選取，應用程式會在系統支援時保留資料夾的讀寫權限。每次匯出仍由您選擇目標位置。點按紀錄右側的 × 可移除紀錄，不會刪除檔案。清除應用程式資料或解除安裝會清空紀錄，複製保險庫時不會一併複製紀錄。</p>
     <p><strong>匯入後預設保留原檔，匯出後預設保留保險庫內的檔案。</strong>您可在本機分別啟用兩項刪除功能，每次刪除仍須您確認。透過檔案選擇器匯入後，可刪除支援此操作的原檔。匯出至本機後，可刪除保險庫內的相應檔案。匯出的副本會保留，不受保險庫密碼保護。萌喵無法還原已從保險庫刪除的檔案。</p>
-    <p>刪除前，萌喵會在裝置上核對檔案內容、大小及修改時間等資料。用於核對的檔案識別碼及摘要只會暫存於記憶體內，不會傳送給開發者。傳輸失敗或無法核對的檔案會保留。</p>
+    <p>刪除前，萌喵會在裝置上核對檔案內容、大小及修改時間等資料。用於核對的檔案識別碼及摘要只會暫存於記憶體內，不會傳送給開發者。傳輸失敗或無法核對的檔案會保留。無法確認副本已儲存時，也會保留原始檔案。</p>
 
-    <h2>密碼、指紋和本機設定</h2>
+    <h2>密碼、快速解鎖和本機設定</h2>
     <p>保險庫密碼用於保護解密金鑰。萌喵不會以明文儲存密碼，亦無法找回或重設忘記的密碼。</p>
-    <p>啟用指紋快速解鎖後，驗證由 Android 系統完成。萌喵不會讀取或儲存指紋圖像或指紋範本。快速解鎖所用資料由 Android 金鑰儲存庫保護，供目前裝置上的這次安裝使用。</p>
+    <p>啟用快速解鎖後，Android 系統負責驗證生物辨識資料或屏幕鎖定憑證。萌喵不會讀取或儲存生物辨識資料、系統 PIN 碼、解鎖圖案或屏幕鎖定密碼。快速解鎖所用資料由 Android 金鑰儲存庫保護，供目前裝置上的這次安裝使用。</p>
     <p>資料夾授權、保險庫捷徑及名稱、外觀偏好和 Pro 狀態會儲存在應用程式的本機資料內，供下次開啟時使用。</p>
+    <p><strong>「屏幕擷取保護」預設為啟用。</strong>萌喵會要求 Android 系統阻止截圖及屏幕錄影。停用後，應用程式內顯示的相片及影片可能會被擷取。這些截圖及錄影會儲存在保險庫外，不受保險庫密碼保護。密碼畫面仍受保護。</p>
+    <p><strong>屏幕關閉時，保險庫會自動鎖定。</strong>預設情況下，屏幕亮起時切換應用程式，保險庫會保持解鎖。其他人如能使用您已解鎖的裝置，便可能返回萌喵查看檔案。如需在應用程式轉到背景時鎖定保險庫，請在「設定 → 安全」中啟用「離開時鎖定」。這兩項設定會儲存在本機，適用於所有保險庫。</p>
 
     <h2>Google Play 購買</h2>
     <p>Google Play 處理 Pro 購買、確認及還原購買。萌喵會查詢本應用程式的購買狀態，並使用商品識別碼、購買狀態和購買權杖確認交易及判斷 Pro 權益。應用程式會在本機儲存 Pro 是否已啟用，<strong>不會將購買權杖傳送至開發者伺服器</strong>。</p>
@@ -143,7 +152,7 @@
 
     <h2>資料保留與刪除</h2>
     <ul>
-      <li>保險庫檔案會留在您選擇的資料夾，直至您刪除檔案。移除保險庫捷徑只會移除本機入口和相關授權，檔案仍留在原來的資料夾。</li>
+      <li>保險庫檔案會留在您選擇的資料夾，直至您刪除檔案。移除捷徑或匯出紀錄不會刪除檔案。萌喵會釋放不再使用的資料夾存取權限。接近系統授權數量上限時，萌喵會優先保留保險庫的存取權限，並可能釋放最久未使用且只供匯出的資料夾權限。相關紀錄仍會保留，再次使用時可能需要重新授權。</li>
       <li>清除應用程式資料或解除安裝會移除本機設定及捷徑。<strong>保險庫檔案仍會保留。</strong>重新安裝後，您可重新選取資料夾並輸入原有密碼開啟保險庫。</li>
       <li>系統相簿的原檔、匯出的檔案和您自行製作的備份各自獨立，可在各自的儲存位置管理或刪除。</li>
       <li>Google Play 交易紀錄由 Google 按其政策保留。清除應用程式資料或解除安裝不會刪除這些紀錄。</li>
@@ -156,7 +165,7 @@
 
   <article lang="zh-TW" data-policy hidden>
     <h1>萌喵（Cute Cat）隱私權政策</h1>
-    <p class="meta">生效日期：<time datetime="2026-12-13">2026年12月13日</time><br>
+    <p class="meta">生效日期：<time datetime="2026-12-16">2026年12月16日</time><br>
       適用應用程式：萌喵（Android，<code>com.slb.cutecat</code>）<br>
       開發者聯絡方式：<a href="mailto:sherlaby2dd@gmail.com">sherlaby2dd@gmail.com</a></p>
     <p>萌喵由個人開發者營運。本政策說明應用程式如何處理您的資料。</p>
@@ -165,13 +174,16 @@
     <p>萌喵透過 Android 系統選擇器存取您選取的照片、影片和資料夾，用於匯入、預覽、播放、刪除或匯出。匯入的媒體及相關檔案資訊會加密儲存在您選擇的保險庫資料夾中。預覽和播放時，應用程式會依需要在裝置上解密。</p>
     <p><strong>開發者不會接收您的保險庫檔案、照片、影片或保險庫密碼。</strong>萌喵無須註冊應用程式帳號，也不提供雲端同步或雲端備份。</p>
     <p>匯出時，應用程式將解密後的副本寫入您當次選取的資料夾。如果該資料夾由第三方服務提供，匯出檔案的處理適用於該服務的政策。</p>
+    <p>匯出成功後，萌喵會在本機為每個保險庫加密儲存最近使用的最多 5 個匯出資料夾。為方便再次選取，應用程式會在系統支援時保留資料夾的讀寫權限。每次匯出仍由您選擇目的地。輕觸記錄右側的 × 可移除記錄，不會刪除檔案。清除應用程式資料或解除安裝會清空記錄，複製保險庫時不會一併複製記錄。</p>
     <p><strong>匯入後預設保留原始檔案，匯出後預設保留保險庫內的檔案。</strong>您可在這部裝置上分別啟用兩項刪除功能，每次刪除仍須您確認。透過檔案選擇器匯入後，可刪除支援此操作的原始檔案。匯出至本機後，可刪除保險庫內對應的檔案。匯出的副本會保留，不受保險庫密碼保護。萌喵無法復原已從保險庫刪除的檔案。</p>
-    <p>刪除前，萌喵會在裝置上比對檔案內容、大小及修改時間等資訊。用於比對的檔案識別碼和摘要僅暫存在記憶體中，不會傳送給開發者。傳輸失敗或無法比對的檔案會保留。</p>
+    <p>刪除前，萌喵會在裝置上比對檔案內容、大小及修改時間等資訊。用於比對的檔案識別碼和摘要僅暫存在記憶體中，不會傳送給開發者。傳輸失敗或無法比對的檔案會保留。無法確認副本已儲存時，也會保留原始檔案。</p>
 
-    <h2>密碼、指紋和本機設定</h2>
+    <h2>密碼、快速解鎖和本機設定</h2>
     <p>保險庫密碼用於保護解密金鑰。萌喵不會以明文儲存密碼，也無法找回或重設忘記的密碼。</p>
-    <p>開啟指紋快速解鎖後，由 Android 系統完成驗證。萌喵不會讀取或儲存指紋影像或指紋範本。快速解鎖所用資料由 Android 金鑰儲存庫保護，供目前裝置上的這次安裝使用。</p>
+    <p>啟用快速解鎖後，Android 系統會驗證生物辨識資訊或螢幕鎖定憑證。萌喵不會讀取或儲存生物辨識資訊、系統 PIN 碼、解鎖圖案或螢幕鎖定密碼。快速解鎖所用資料由 Android 金鑰儲存庫保護，供目前裝置上的這次安裝使用。</p>
     <p>資料夾授權、保險庫捷徑及名稱、外觀偏好和 Pro 狀態會儲存在應用程式的本機資料中，供下次開啟時使用。</p>
+    <p><strong>「螢幕擷取保護」預設為啟用。</strong>萌喵會要求 Android 系統阻止螢幕截圖和錄影。停用後，應用程式中顯示的照片和影片可能會被擷取。這些截圖和錄影會儲存在保險庫外，不受保險庫密碼保護。密碼畫面仍受保護。</p>
+    <p><strong>螢幕關閉時，保險庫會自動鎖定。</strong>依預設，螢幕亮著時切換應用程式，保險庫會保持解鎖。其他人如果能使用您已解鎖的裝置，就可能返回萌喵查看檔案。如需在應用程式進入背景時鎖定保險庫，請在「設定 → 安全」中啟用「離開時鎖定」。這兩項設定會儲存在本機，適用於所有保險庫。</p>
 
     <h2>Google Play 購買</h2>
     <p>Google Play 處理 Pro 購買、確認及還原購買。萌喵會查詢本應用程式的購買狀態，並使用商品 ID、購買狀態和購買權杖確認交易及判斷 Pro 權益。應用程式會在本機儲存 Pro 是否已啟用，<strong>不會將購買權杖傳送到開發者伺服器</strong>。</p>
@@ -182,7 +194,7 @@
 
     <h2>資料保留與刪除</h2>
     <ul>
-      <li>保險庫檔案會保留在您選擇的資料夾，直到您刪除檔案。移除保險庫捷徑只會移除本機捷徑和相關授權，檔案仍保留在原資料夾。</li>
+      <li>保險庫檔案會保留在您選擇的資料夾，直到您刪除檔案。移除捷徑或匯出記錄不會刪除檔案。萌喵會釋放不再使用的資料夾存取權限。接近系統授權數量上限時，萌喵會優先保留保險庫的存取權限，並可能釋放最久未使用且僅供匯出的資料夾權限。相關記錄仍會保留，再次使用時可能需要重新授權。</li>
       <li>清除應用程式資料或解除安裝會移除本機設定和捷徑。<strong>保險庫檔案仍會保留。</strong>重新安裝後，可以重新選取資料夾並輸入原密碼開啟保險庫。</li>
       <li>系統相簿的原始檔案、匯出的檔案和自行建立的備份是各自獨立的副本，可以在各自的儲存位置管理或刪除。</li>
       <li>Google Play 交易記錄由 Google 依其政策保留。清除應用程式資料或解除安裝不會刪除這些記錄。</li>
